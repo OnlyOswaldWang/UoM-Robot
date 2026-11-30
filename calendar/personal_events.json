@@ -37,5 +37,26 @@
       "Event Page: https://www.eventbrite.com/e/robotics-innovation-showcase-2026-from-potential-to-progress-tickets-2001162173932"
     ],
     "url": "https://www.eventbrite.com/e/robotics-innovation-showcase-2026-from-potential-to-progress-tickets-2001162173932"
+  },
+  {
+    "uid": "advisor-meeting-judith-apsley-20261202-1130@uom-robot-calendar",
+    "dtstamp": "20261130T190000Z",
+    "start_utc": "20261202T113000Z",
+    "end_utc": "20261202T120000Z",
+    "status": "TENTATIVE",
+    "title": "[ADVISOR MEETING] Individual Meeting with Judith Apsley",
+    "location": "Nancy Rothwell Building - Room 2A.007, University of Manchester",
+    "description": [
+      "Event Type: Academic Advisor Meeting",
+      "Start Time: 11:30 (Europe/London)",
+      "End Time: 12:00 (Europe/London; provisional 30-minute duration)",
+      "Location: Nancy Rothwell Building, Room 2A.007",
+      "Host / Advisor: Judith Apsley",
+      "Delivery Mode: In Person",
+      "Other Information: Optional individual advisor discussion about your course, placements and careers.",
+      "Booking Status: Tentative calendar entry only. Reserve the 11:30 slot in AdvisorMeetingDec26.xlsx or confirm with Judith Apsley by email.",
+      "Duration: Not specified in the email; 30 minutes is a provisional placeholder.",
+      "Next Scheduled Class: 12:00 Robotic Systems Design Project lecture in Engineering Building B (allow walking time)."
+    ]
   }
 ]
