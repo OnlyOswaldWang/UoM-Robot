@@ -124,7 +124,7 @@ def format_ics(raw):
                         "SUMMARY:" + esc(event["title"]),
                         "LOCATION:" + esc(event["location"]),
                         "DESCRIPTION:" + esc("\n".join(event["description"])),
-                        "STATUS:CONFIRMED",
+                        "STATUS:" + event.get("status", "CONFIRMED"),
                         "URL:" + event["url"],
                         "END:VEVENT",
                     ])
