@@ -4321,5 +4321,25 @@ END:VEVENT
 X-WR-CALNAME:UoM | Robotics Timetable
 X-WR-CALDESC:English University of Manchester timetable
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
+BEGIN:VEVENT
+UID:advisor-meeting-judith-apsley-20261202-1130@uom-robot-calendar
+DTSTAMP:20261130T190000Z
+DTSTART:20261202T113000Z
+DTEND:20261202T120000Z
+SUMMARY:[ADVISOR MEETING] Individual Meeting with Judith Apsley
+LOCATION:Nancy Rothwell Building - Room 2A.007\, University of Manch
+ ester
+DESCRIPTION:Event Type: Academic Advisor Meeting\nStart Time: 11:30 
+ (Europe/London)\nEnd Time: 12:00 (Europe/London\; provisional 30-mi
+ nute duration)\nLocation: Nancy Rothwell Building\, Room 2A.007\nHo
+ st / Advisor: Judith Apsley\nDelivery Mode: In Person\nOther Inform
+ ation: Optional individual advisor discussion about course\, placem
+ ents and careers.\nBooking Status: Tentative calendar entry only. R
+ eserve the 11:30 slot in AdvisorMeetingDec26.xlsx or confirm with J
+ udith Apsley by email.\nDuration: Not specified in the email\; 30 m
+ inutes is a provisional placeholder.\nNext Scheduled Class: 12:00 R
+ obotic Systems Design Project lecture in Engineering Building B (al
+ low walking time).
+STATUS:TENTATIVE
+END:VEVENT
 END:VCALENDAR
-
